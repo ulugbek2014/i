@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top left, #1b1f33, #0b0d16 234%);
+  color: white;
+  overflow-x: hidden;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropbtn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 35px;
+  background: #141726;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 8px 15px;
+  text-decoration: none;
+  color: white;
+  border-radius: 6px;
+}
+
+.dropdown-content a:hover,
+.dropdown-content .active {
+  background: #7c5cff;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.auth a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: white;
+}
+
+.auth button {
+  background: #b8a9ff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.characters {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 40px;
+  padding: 120px 40px 60px;
+  flex-wrap: wrap;
+}
+
+.character {
+  position: relative;
+  width: 260px;
+  text-align: center;
+  top: 67px;
+}
+
+
+.char-img {
+  width: 220px;
+  position: absolute;
+  top: -167px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  transition: 0.4s ease;
+}
+
+.character:hover .char-img {
+  transform: translateX(-50%) scale(1.05);
+}
+
+
+.card {
+  background: #141726;
+  border-radius: 25px;
+  padding: 120px 20px 25px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.5);
+  min-height: 230px;
+}
+
+.card h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #cfcfe8;
+}
+
+
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 30px;
+  border-top: 1px solid #222;
+  margin-top: 40px;
+  font-size: 14px;
+}
+.footer{
+    top: 78%;
+}
+
+.footer a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: white;
+}
+
